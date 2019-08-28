@@ -1,4 +1,4 @@
-This wiki is intended for end users of the program. If you are interested in developing STEPWAT2 you can generate our API-level Doxygen documentation by cloning the repository and completing the following steps:
+This wiki is intended for end users of the program. If you are interested in developing STEPWAT2 you can generate our API-level [Doxygen](http://www.doxygen.nl/) documentation by cloning the repository and completing the following steps:
 
 ### For Mac Users ###
 * Install Doxygen using brew:
