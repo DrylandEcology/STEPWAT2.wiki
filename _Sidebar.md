@@ -18,4 +18,24 @@
 * [sxw.in](https://github.com/DrylandEcology/STEPWAT2/wiki/sxw.in)
 * [sxwdebug.in](https://github.com/DrylandEcology/STEPWAT2/wiki/sxwdebug.in)
 
+<details>
+<summary>Gridded Mode Inputs</summary>
+<br>
+
+* grid_disturbances.csv
+* grid_initSpecies.csv
+* grid_setup.in
+* grid_soils.csv
+
+</details>
+
+</details>
+
+<details>
+<summary>Output Files</summary>
+<br>
+
+* Single-plot Output
+* Gridded Mode Output
+
 </details>
