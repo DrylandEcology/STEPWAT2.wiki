@@ -7,15 +7,15 @@
 <br>
 
 * [Summary](https://github.com/DrylandEcology/STEPWAT2/wiki/Input-Parameters)
-* rgroup.in
-* species.in
-* bmassflags.in
-* env.in
-* maxrgroupspecies.in
-* model.in
-* mortflags.in
-* plot.in
-* sxw.in
-* sxwdebug.in
+* [rgroup.in](https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in)
+* [species.in](https://github.com/DrylandEcology/STEPWAT2/wiki/species.in)
+* [bmassflags.in](https://github.com/DrylandEcology/STEPWAT2/wiki/bmassflags.in)
+* [env.in](https://github.com/DrylandEcology/STEPWAT2/wiki/env.in)
+* [maxrgroupspecies.in](https://github.com/DrylandEcology/STEPWAT2/wiki/maxrgroupspecies.in)
+* [model.in](https://github.com/DrylandEcology/STEPWAT2/wiki/model.in)
+* [mortflags.in](https://github.com/DrylandEcology/STEPWAT2/wiki/mortflags.in)
+* [plot.in](https://github.com/DrylandEcology/STEPWAT2/wiki/plot.in)
+* [sxw.in](https://github.com/DrylandEcology/STEPWAT2/wiki/sxw.in)
+* [sxwdebug.in](https://github.com/DrylandEcology/STEPWAT2/wiki/sxwdebug.in)
 
 </details>
