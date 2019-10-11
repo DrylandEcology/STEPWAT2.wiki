@@ -77,4 +77,4 @@ The fourth and last table. These inputs allow for the implementation of wildfire
 * `cheatgrass_coefficient`, the intercept of the cheatgrass biomass-fire probability equation.
 * `wild_fire_slope`, the slope of the cheatgrass biomass-fire probability equation. 
 
-# [click here to see an example rgroup.in file with equation references](https://github.com/DrylandEcology/STEPWAT2/wiki/Example-group.in-File)
+# [Click here to see an example file with references](https://github.com/DrylandEcology/STEPWAT2/wiki/Example-group.in-File)
