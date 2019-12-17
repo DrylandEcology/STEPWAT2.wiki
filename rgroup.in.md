@@ -50,6 +50,8 @@ This is the first table in the file. These parameters MUST be defined for all re
   * Input a value greater than 1 to indicate grazing on a fixed interval.
 * `proportion_grazing`, the proportion of total biomass revved due to grazing.
 * `grazingfreq_startyr`, the start year for grazing.
+* `biomass`, along with transpiration, construct a simple linear relationship (grams per centimeter) used to calculate bvt.
+* `transpiration`, along with biomass, construct a simple linear relationship (grams per centimeter) used to calculate bvt.
 
 ## Resource Availability Parameters
 The second table in the file. These parameters all relate to resource availability and must be defined for every group defined in the first table. The columns, as they appear from left to right, are:
