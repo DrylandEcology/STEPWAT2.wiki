@@ -2,6 +2,8 @@
 
 [For Developers](https://github.com/DrylandEcology/STEPWAT2/wiki/For-Developers)
 
+[Running on Windows](https://github.com/DrylandEcology/STEPWAT2/wiki/Running-STEPWAT2-on-Windows-10)
+
 <details>
 <summary>Input Parameters</summary>
 <br>
