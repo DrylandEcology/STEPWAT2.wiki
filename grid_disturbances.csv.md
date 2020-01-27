@@ -9,7 +9,7 @@ There are 11 columns in the disturbance file:
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
 ## cell
-The number of the cell. Remember that cells are rounded by row and 0-indexed. For example a 4 x 4 grid would be numbered
+The number of the cell. Remember that cells are numbered by row and 0-indexed. For example a 4 x 4 grid would be numbered
 
 | 0 | 1 | 2 | 3 |
 | :--: | :--: | :--: | :--: |
