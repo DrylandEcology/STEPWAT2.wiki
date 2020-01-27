@@ -24,6 +24,7 @@
 <summary>Gridded Mode Inputs</summary>
 <br>
 
+* [grid_colonization.csv](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_colonization.csv)
 * [grid_disturbances.csv](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_disturbances.csv)
 * [grid_initSpecies.csv](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_initSpecies.csv)
 * [grid_setup.in](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_setup.in)
