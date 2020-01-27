@@ -1,4 +1,4 @@
-`grid_disturbances` allows you to specify cell-specific disturbance regimes. 
+`grid_disturbances.csv` allows you to specify cell-specific disturbance regimes. 
 * These disturbance regimes will override the disturbance inputs from [rgroup.in](https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in)
 * This file will only be read if the appropriate flag in [grid_setup.in](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_setup.in) is set.
 * This file **must** contain an entry for every cell. It may have more entries than cells, but never less.
