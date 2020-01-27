@@ -39,10 +39,10 @@ Causes a wildfire in the cell at the specified year. Input 0 to turn _off_ kill 
 The start year of a fire regime. This input only matters when coupled with either **Prescribed_killfreq** or **ignition**.
 
 ## Prescribed_killfreq
-Input for periodic prescribed wildfire.
+Input for prescribed wildfire frequency.
 * 0 turns _off_ prescribed fire.
 * A whole number > 0 specifies a periodic return interval.
-* A decimal values < 1 and > 0 specifies stochastic prescribed fire where the value is the probability of fire for a given year.
+* A decimal value < 1 and > 0 specifies stochastic prescribed fire where the value is the probability of fire for a given year.
 
 ## extirp
 A value between 0 and N where N is the number of years of the simulation. Extirpates all rgroups in this cell in the given year. Input 0 to turn _off_.
