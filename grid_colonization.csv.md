@@ -1,5 +1,5 @@
 `grid_colonization.csv` is the file where all colonization events are specified. 
-* A colonization event will provide a species with seeds and, if the species is turned off, it will will turn the species on.
+* A colonization event will provide a species with seeds and, if the species is turned off, it will turn the species on.
 * Each row in this file is referred to as a "colonization event". 
 * Removing all events from this file will turn off colonization. 
 * There can be a maximum of 50 events in a single simulation.
