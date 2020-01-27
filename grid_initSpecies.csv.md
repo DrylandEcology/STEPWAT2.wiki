@@ -33,3 +33,21 @@ This field will only be read if _copy\_cell_ is `1`.
 The rest of the columns are named after every species in the simulation. 
 * Inputing 1 will turn on initialization for the species.
 * Inputing 0 will turn off initialization for the species. 
+
+## Example
+Here is an example for a 2 x 2 grid.
+
+| cell | copy_cell | copy_which | artr | trdu | cryp | amre | chen | acmi | phho | arfr | lipu | brar | vuoc | spp1 | spp2 | pose | koma | bogr | spcr | gusa | chvi |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 0 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2 | 1 | 0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 3 | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 4 | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+* Cell 0 has initialization turned on for `artr` and `cryp`
+* Cell 1 has initialization turned on for `trdu` and `amre`
+* Cell 2 will copy cell 0
+* Cell 3 will copy cell 1
+* Note that a Cell 4 is declared even though the grid is only 2 x 2. This input will not be a problem; it will simply be ignored.
+
