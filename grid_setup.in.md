@@ -6,9 +6,9 @@ The parameters in this file, in order of appearance, are:
 
 \<number of rows\> \<number of columns\>
 
-\<use [disturbance file](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_disturbances.csv)?\>     # 0 for no, 1 for yes
+\<use [disturbance file](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_disturbances.csv)?\> # 0 for no, 1 for yes. If you input 0 the disturbance parameters from [rgroup.in](https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in) will be used for every cell.
 
-\<use [soil file](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_soils.csv)?\>      # 0 for no, 1 for yes
+\<use [soil file](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_soils.csv)?\> # 0 for no, 1 for yes. If you input 0 the default soil file from non-gridded mode will be used for every cell.
 
 \<use seed dispersal?\>     # 0 for no, 1 for yes
 
@@ -20,6 +20,22 @@ The parameters in this file, in order of appearance, are:
 
 \<write seed dispersal summary file?\>    # 0 for no, 1 for yes
 
-\<output separator\> # We recommend using a comma (`,`)
+\<output separator\> # We recommend using a comma (`,`). This only affects the seed dispersal output file.
 
+
+## Example:
+```
+2 2
+1
+1
+1
+spinup
+300
+1
+0
+,
+```
+In this example the user requests a 2 x 2 grid using the disturbance input file, the soil input file, and seed dispersal. Spinup is used as the initialization file and will run for 300 years before the simulation begins. Output will be generated for each cell. A seed dispersal summary file will not be generated, therefore specifying a comma as the output separator will have no effect.
+
+## NOTE
 This file is expected to change in the near future, so make sure you read the file carefully in case this guide is no longer up-to-date.
