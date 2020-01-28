@@ -19,7 +19,7 @@ The number of the cell that this soil layer applies to. Remember, cells are 0-in
 | 12 | 13 | 14 | 15 |
 
 ## copy_cell
-This column should be left blank if you do not want to copy another cell. If you do want to copy another cell put the cell number of the other cell here.
+This column should be left blank if you _do not_ want to copy another cell. If you _do_ want to copy another cell put the cell number of the other cell here.
 
 If you do choose to copy another cell you do not need to provide any other inputs for the current cell.
 
