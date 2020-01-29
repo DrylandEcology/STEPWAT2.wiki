@@ -18,10 +18,7 @@ The parameters in this file, in order of appearance, are:
 
 \<write separate output files for each cell?\>    # 0 for no, 1 for yes
 
-\<write seed dispersal summary file?\>    # 0 for no, 1 for yes
-
-\<output separator\> # We recommend using a comma (`,`). This only affects the seed dispersal output file.
-
+\<write seed dispersal events output file?\>    # 0 for no, 1 for yes
 
 ## Example:
 ```
@@ -32,10 +29,9 @@ The parameters in this file, in order of appearance, are:
 spinup
 300
 1
-0
-,
+1
 ```
-In this example the user requests a 2 x 2 grid using the disturbance input file, the soil input file, and seed dispersal. Spinup is used as the initialization file and will run for 300 years before the simulation begins. Output will be generated for each cell. A seed dispersal summary file will not be generated, therefore specifying a comma as the output separator will have no effect.
+In this example the user requests a 2 x 2 grid using the disturbance input file, the soil input file, and seed dispersal. Spinup is used as the initialization file and will run for 300 years before the simulation begins. Output will be generated for each cell. A file will also be written describing every instance of seed dispersal.
 
 ## NOTE
 This file is expected to change in the near future, so make sure you read the file carefully in case this guide is no longer up-to-date.
