@@ -33,31 +33,31 @@ The soil layer that the current row is describing. This value must be between 1 
 The depth, in centimeters, of the layer currently being described.
 
 ## matricd
-The matricd of the layer currently being described.
+The bulk density (g/cm^3) of the layer currently being described.
 
 ## gravel_content
 A value between 0 and 1. The percent of the layer comprised of gravel.
 
 ## evco
-The evco of the layer currently being described.
+The proportion of total baresoil evaporation of the layer currently being described.
 
 ## trco_grass
-The trco for grass of the layer currently being described.
+The proportion of total transpiration from this soil layer for grasses.
 
 ## trco_shrub
-The trco for shrubs of the layer currently being described.
+The proportion of total transpiration from this soil layer for shrubs.
 
 ## trco_tree
-The trco for trees of the layer currently being described.
+The proportion of total transpiration from this soil layer for trees.
 
 ## trco_forb
-The trco for forbs of the layer currently being described.
+The proportion of total transpiration from this soil layer for forbs.
 
 ## sand
-A value between 0 and 1. The percent of the layer comprised of sand.
+A value between 0 and 1. The percentage of the layer comprised of sand.
 
 ## clay
-A value between 0 and 1. The percent of the layer comprised of clay.
+A value between 0 and 1. The percentage of the layer comprised of clay.
 
 ## imperm
 The impermeability of the soil layer.
