@@ -12,7 +12,7 @@ The parameters in this file, in order of appearance, are:
 
 \<use seed dispersal?\>     # 0 for no, 1 for yes
 
-\<initialization method\>    # Acceptable inputs are "spinup" or "none"
+\<use spinup?\>    # 0 for no, 1 for yes. The species that will spin up are defined in [this file](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_spinupSpecies.csv).
 
 \<number of years to perform initialization\>  # A value must exist here, but it will only be used if "spinup" is used.
 
