@@ -1,4 +1,4 @@
-`grid_initSpecies.csv` is the file where you can specify which species will be a part of initialization.
+`grid_spinupSpecies.csv` is the file where you can specify which species will be a part of initialization.
 * This file is species specific and cell specific.
 * This file will only be read if initialization is turned on in [grid_setup.in](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_setup.in).
 
