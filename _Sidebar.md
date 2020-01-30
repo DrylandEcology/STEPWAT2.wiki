@@ -1,5 +1,7 @@
 [Home](https://github.com/DrylandEcology/STEPWAT2/wiki)
 
+[Getting Started](https://github.com/DrylandEcology/STEPWAT2/wiki/Getting-Started)
+
 [For Developers](https://github.com/DrylandEcology/STEPWAT2/wiki/For-Developers)
 
 [Modules](https://github.com/DrylandEcology/STEPWAT2/wiki/Modules)
