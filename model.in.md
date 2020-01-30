@@ -1,7 +1,7 @@
 This file describes the basic behavior of the simulation. 
 It contains 3 inputs in the following format:
 
-\<number of iterations\> \< number of years\> \<random number generator seed\>
+\<number of iterations\> \<number of years\> \<random number generator seed\>
 
 ## Iterations
 The number of times that the simulation will be run.
