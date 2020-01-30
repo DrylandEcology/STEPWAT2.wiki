@@ -31,7 +31,7 @@ spinup
 1
 1
 ```
-In this example the user requests a 2 x 2 grid using the disturbance input file, the soil input file, and seed dispersal. Spinup is used as the initialization file and will run for 300 years before the simulation begins. Output will be generated for each cell. A file will also be written describing every instance of seed dispersal.
+In this example the user requests a 2 x 2 grid using the disturbance input file, the soil input file, and seed dispersal. Spinup is used as the initialization method and will run for 300 years before the simulation begins. Output will be generated for each cell. A file will also be written describing every instance of seed dispersal.
 
 ## NOTE
 This file is expected to change in the near future, so make sure you read the file carefully in case this guide is no longer up-to-date.
