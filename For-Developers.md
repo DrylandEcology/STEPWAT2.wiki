@@ -5,12 +5,12 @@ This wiki is intended for end users of the program. If you are interested in dev
 ```
 brew install doxygen
 ```
-* Navigate to the STEPWAT2 folder you cloned.
+* Navigate to the STEPWAT2 directory you cloned.
 * Use the make command to generate the documentation:
 ```
 make documentation
 ``` 
-* The make command should automatically open the documentation home page in your default browser. If you need to open it manually issue this command from the STEPWAT2 folder:
+* The make command should automatically open the documentation home page in your default browser. If you need to open it manually issue this command from the STEPWAT2 directory:
 ```
 open Documentation/html/index.html
 ```
@@ -22,12 +22,12 @@ open Documentation/html/index.html
 ```
 sudo apt-get install doxygen
 ```
-* Navigate to the STEPWAT2 folder you cloned.
+* Navigate to the STEPWAT2 directory you cloned.
 * Use the make command to generate the documentation:
 ```
 make documentation
 ```
-* The make command should automatically open the documentation home page in your default browser. If you need to open it manually issue this command from the STEPWAT2 folder:
+* The make command should automatically open the documentation home page in your default browser. If you need to open it manually issue this command from the STEPWAT2 directory:
 ```
 xdg-open Documentation/html/index.html
 ```
