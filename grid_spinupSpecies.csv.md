@@ -1,6 +1,6 @@
-`grid_spinupSpecies.csv` is the file where you can specify which species will be a part of initialization.
+`grid_spinupSpecies.csv` is the file where you can specify which species will be a part of [Spinup](https://github.com/DrylandEcology/STEPWAT2/wiki/Spinup).
 * This file is species specific and cell specific.
-* This file will only be read if initialization is turned on in [grid_setup.in](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_setup.in).
+* This file will only be read if [Spinup](https://github.com/DrylandEcology/STEPWAT2/wiki/Spinup) is turned on in [grid_setup.in](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_setup.in).
 
 The columns in the file are
 
@@ -31,8 +31,8 @@ This field will only be read if _copy\_cell_ is `1`.
 
 ## artr, trdu, ...
 The rest of the columns are named after every species in the simulation. 
-* Inputing 1 will turn on initialization for the species.
-* Inputing 0 will turn off initialization for the species. 
+* Inputing 1 will turn on Spinup for the species.
+* Inputing 0 will turn off Spinup for the species. 
 
 ## Example
 Here is an example for a 2 x 2 grid.
@@ -45,8 +45,8 @@ Here is an example for a 2 x 2 grid.
 | 3 | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 4 | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-* Cell 0 has initialization turned on for `artr` and `cryp`
-* Cell 1 has initialization turned on for `trdu` and `amre`
+* Cell 0 has Spinup turned on for `artr` and `cryp`
+* Cell 1 has Spinup turned on for `trdu` and `amre`
 * Cell 2 will copy cell 0
 * Cell 3 will copy cell 1
 * Note that a Cell 4 is declared even though the grid is only 2 x 2. This input will not be a problem; it will simply be ignored.
