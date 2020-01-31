@@ -21,4 +21,7 @@ Each of these modules have their own input files.
 
 ## Running Gridded Mode
 Gridded mode is turned on by providing the `-g` flag to the program. See the [getting started](https://github.com/DrylandEcology/STEPWAT2/wiki/Getting-Started) tutorial to run a basic gridded mode simulation.
+
+## Output from Gridded Mode
+The basic output from gridded mode is described [here](https://github.com/DrylandEcology/STEPWAT2/wiki/Gridded-Mode-Output). Seed dispersal can also output some results which are described [here](https://github.com/DrylandEcology/STEPWAT2/wiki/Seed-Dispersal-Output).
  
