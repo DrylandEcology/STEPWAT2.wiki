@@ -44,3 +44,11 @@
 * Gridded Mode Output
 
 </details>
+
+<details>
+<summary>References</summary>
+<br>
+
+* [Seed Dispersal](https://github.com/DrylandEcology/STEPWAT2/wiki/Seed-Dispersal-References)
+
+</details>
