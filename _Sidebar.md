@@ -6,8 +6,6 @@
 
 [Modules](https://github.com/DrylandEcology/STEPWAT2/wiki/Modules)
 
-[Running on Windows](https://github.com/DrylandEcology/STEPWAT2/wiki/Running-STEPWAT2-on-Windows-10)
-
 <details>
 <summary>Input Parameters</summary>
 <br>
