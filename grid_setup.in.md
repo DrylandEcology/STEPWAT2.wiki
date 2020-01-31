@@ -1,4 +1,4 @@
-This is the main setup file for the grid module. Similar to [model.in](https://github.com/DrylandEcology/STEPWAT2/wiki/model.in), this file is where you make big-picture decisions about the simulation.
+This is the main setup file for the [grid module](https://github.com/DrylandEcology/STEPWAT2/wiki/Gridded-Mode). Similar to [model.in](https://github.com/DrylandEcology/STEPWAT2/wiki/model.in), this file is where you make big-picture decisions about the simulation.
 * The `#` character is the comment symbol. Anything written after a `#` on the same line will be ignored.
 * All white space is ignored.
 
@@ -12,9 +12,9 @@ The parameters in this file, in order of appearance, are:
 
 \<use seed dispersal?\>     # 0 for no, 1 for yes
 
-\<use spinup?\>    # 0 for no, 1 for yes. The species that will spin up are defined in [this file](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_spinupSpecies.csv).
+\<use [Spinup](https://github.com/DrylandEcology/STEPWAT2/wiki/Spinup)?\>    # 0 for no, 1 for yes. The species that will spin up are defined in [this file](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_spinupSpecies.csv).
 
-\<number of years to perform spinup\>  # A value must exist here, but it will only be used if "spinup" is used.
+\<number of years to perform [Spinup](https://github.com/DrylandEcology/STEPWAT2/wiki/Spinup)\>  # A value must exist here, but it will only be used if "spinup" is used.
 
 \<write separate output files for each cell?\>    # 0 for no, 1 for yes
 
