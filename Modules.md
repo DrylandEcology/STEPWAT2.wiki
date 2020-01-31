@@ -6,5 +6,5 @@ This page will contain brief descriptions of every module in the program from a 
   * [Seed Dispersal](https://github.com/DrylandEcology/STEPWAT2/wiki/Seed-Dispersal)
   * [Colonization](https://github.com/DrylandEcology/STEPWAT2/wiki/Colonization)
 
-
+## Display Modules
 * [Progress Bar](https://github.com/DrylandEcology/STEPWAT2/wiki/Progress-Bar)
