@@ -1,0 +1,1 @@
+This page will contain a description of the basic gridded mode output, i.e. everything output from gridded mode except seed dispersal.
