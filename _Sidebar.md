@@ -41,7 +41,7 @@
 <br>
 
 * Single-plot Output
-* Gridded Mode Output
+* [Gridded Mode Output](https://github.com/DrylandEcology/STEPWAT2/wiki/Gridded-Mode-Output)
 * [Seed Dispersal Output](https://github.com/DrylandEcology/STEPWAT2/wiki/Seed-Dispersal-Output)
 
 </details>
