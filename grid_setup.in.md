@@ -10,7 +10,7 @@ The parameters in this file, in order of appearance, are:
 
 \<use [soil file](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_soils.csv)?\> # 0 for no, 1 for yes. If you input 0 the default soil file from non-gridded mode will be used for every cell.
 
-\<use seed dispersal?\>     # 0 for no, 1 for yes
+\<use [seed dispersal](https://github.com/DrylandEcology/STEPWAT2/wiki/Seed-Dispersal)?\>     # 0 for no, 1 for yes
 
 \<use [Spinup](https://github.com/DrylandEcology/STEPWAT2/wiki/Spinup)?\>    # 0 for no, 1 for yes. The species that will spin up are defined in [this file](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_spinupSpecies.csv).
 
