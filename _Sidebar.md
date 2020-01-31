@@ -28,7 +28,7 @@
 
 * [grid_colonization.csv](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_colonization.csv)
 * [grid_disturbances.csv](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_disturbances.csv)
-* [grid_initSpecies.csv](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_spinupSpecies.csv)
+* [grid_spinupSpecies.csv](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_spinupSpecies.csv)
 * [grid_setup.in](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_setup.in)
 * [grid_soils.csv](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_soils.csv)
 
