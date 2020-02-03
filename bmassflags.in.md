@@ -1,4 +1,4 @@
-The bmassflags.in file dictates what output the program will generate. The program expects this file to contain 16 inputs on separated by 1 or more spaces on a **single line**. You may use the `#` character at the beginning to any line to add a comment to the file.
+The bmassflags.in file dictates what output the program will generate. The program expects this file to contain 16 inputs separated by 1 or more spaces on a **single line**. You may use the `#` character at the beginning to any line to add a comment to the file.
 
 The inputs, in the order that they appear, are
 ```
