@@ -6,7 +6,7 @@ By the end of this tutorial you will know how to compile and execute both the gr
 ## What you will need
 * A computer running either OSX or Linux. [If you are on windows additional steps are required](https://github.com/DrylandEcology/STEPWAT2/wiki/Running-STEPWAT2-on-Windows-10)
 * [GNU make](https://www.gnu.org/software/make/). This comes pre-installed on virtually every computer, but make sure you have the latest version.
-* The STEPWAT2 source code. [Click here if you are unfamiliar with how to download software on GitHub](I NEED TO MAKE A PAGE FOR THIS).
+* The STEPWAT2 source code. [Click here if you are unfamiliar with how to download software on GitHub](https://github.com/DrylandEcology/STEPWAT2/wiki/Downloading-STEPWAT2).
 
 ## Running non-gridded mode
 * From the command line navigate to your STEPWAT2 directory. 
