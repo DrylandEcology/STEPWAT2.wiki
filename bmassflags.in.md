@@ -83,3 +83,10 @@ Determines if the [species](https://github.com/DrylandEcology/STEPWAT2/wiki/Spec
 Determines if the number of individuals of every species will be output as columns.
 * `y` will output the number of individuals.
 * `n` will not.
+
+## Example file
+```
+# Sumry Yearly Header Sep YrNum Disturb PPT PClass Temp GrpBmass GrpPR GrpSize GrpWf GrpPf SppBmass Indivs
+     y      n	   y   ,     y      n   y     n     y       y     y      y     y      y       y      y
+```
+In this example statistics will be output for the entire simulation, but not for each year. There will be a header, and the entries will be separated by a comma. Year number will be output but disturbances will not. Precipitation will be output but precipitation class will not. Temperature, Group biomass, Group size, wildfire, prescribed fire, species biomass and the number of individuals will all be output.
