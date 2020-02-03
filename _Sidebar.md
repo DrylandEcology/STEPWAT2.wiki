@@ -10,7 +10,6 @@
 <summary>Input Parameters</summary>
 <br>
 
-* [Summary](https://github.com/DrylandEcology/STEPWAT2/wiki/Input-Parameters)
 * [rgroup.in](https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in)
 * [species.in](https://github.com/DrylandEcology/STEPWAT2/wiki/species.in)
 * [bmassflags.in](https://github.com/DrylandEcology/STEPWAT2/wiki/bmassflags.in)
