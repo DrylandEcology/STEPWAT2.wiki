@@ -1,1 +1,0 @@
-STEPWAT2 includes multiple files of modifiable input parameters that allow every aspect of plant growth and mortality to be customized. 
