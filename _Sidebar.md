@@ -51,5 +51,6 @@
 <br>
 
 * [Seed Dispersal](https://github.com/DrylandEcology/STEPWAT2/wiki/Seed-Dispersal-References)
+* [Disturbances](https://github.com/DrylandEcology/STEPWAT2/wiki/Disturbance-References)
 
 </details>
