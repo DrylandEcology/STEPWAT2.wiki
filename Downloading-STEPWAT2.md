@@ -19,6 +19,8 @@ Both the `zip` and the `tar.gz` file contain the entire program. It makes no dif
 * [If you downloaded the zip file follow this tutorial to unzip it](https://www.hostingmanual.net/zipping-unzipping-files-unix/).
 * [If you downloaded the tar.gz file follow this tutorial to extract it](https://www.cyberciti.biz/faq/tar-extract-linux/).
 
+Now that you have downloaded the program return to the [getting started tutorial](https://github.com/DrylandEcology/STEPWAT2/wiki/Getting-Started) to run it.
+
 ***
 
 2) **Download a Branch**
@@ -44,3 +46,5 @@ Click on `Download ZIP` And you will be prompted to save the program.
 [[images/branches_demo_5.png]]
 
 The last step is to unzip the file. If you are unfamiliar with zip files you can read a tutorial [here](https://www.hostingmanual.net/zipping-unzipping-files-unix/).
+
+Now that you have downloaded the program return to the [getting started tutorial](https://github.com/DrylandEcology/STEPWAT2/wiki/Getting-Started) to run it.
