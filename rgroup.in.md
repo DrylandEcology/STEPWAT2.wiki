@@ -51,7 +51,8 @@ The type of vegetation this group represents.
   * Input 4 if this group is forbs.
   * Further information on veg types can be found in the [VegProd.h](https://github.com/DrylandEcology/SOILWAT2/blob/master/SW_VegProd.h) file in [SOILWAT2](https://github.com/DrylandEcology/SOILWAT2).
 
-### killyr A year to kill all members of the group.
+### killyr
+A year to kill all members of the group.
   * Input 0 to turn off killyr.
 
 ### killfreq_startyr
