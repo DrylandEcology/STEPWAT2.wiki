@@ -4,7 +4,7 @@
 
 # Parameters
 
-STEPWAT2 expects this file to contain six lines of input with each line containing a varying number of parameters separated by _at least_ one space. Any line beginning with a `#` will be ignored, Maning you can add unlimited comments to the file. The parameters, in the order that them must appear, are
+STEPWAT2 expects this file to contain six lines of input with each line containing a varying number of parameters separated by _at least_ one space. Any line beginning with a `#` will be ignored, Meaning you can add unlimited comments to the file. The parameters, in the order that them must appear, are
 ```
 (average precipitation) (standard deviation of precipitation) (minimum precipitation) (maximum precipitation) (dry year) (wet year) (% precipitation during growing season) (transpiration window)
 (average temperature) (standard deviation of temperature) (minimum temperature) (maximum temperature) (base growing temperature)
