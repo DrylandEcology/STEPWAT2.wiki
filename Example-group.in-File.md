@@ -70,8 +70,8 @@ succulents	 -0.0025 6.736 -0.0217 6.736
 * density for perennial warm grasses from http://www.fs.fed.us/database/feis/plants/graminoid/koemac/all.html#4 used 1052 KOMA per 2 rod squar and converted to 11 per meter square
 * densities from GZTX data for shrub (gusa), a.warm.forb, a.cool.forb, and p.cool.grass (stco)
 * density for a.warm.grass is an arbitrary value. In this example a.warm.grass is turned off, so the values doesn't matter.
-* space parameter for sagebrush, p.cool.grass, p.warm.grass, a.cool.grass, a.warm.grass, forbs from Bradford & Lauenroth 2006
+* space parameter for sagebrush, p.cool.grass, p.warm.grass, a.cool.grass, a.warm.grass, forbs from [Bradford & Lauenroth 2006](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#controls-over-invasion-of-bromus-tectorum-the-importance-of-climate-soil-disturbance-and-seed-availability)
 * space parameter for shrubs was a guess by Kyle Palmquist.
-* The values and equations for resource availability come from Bradford and Lauenroth 2006
-* The values and equations for wet-year growth modifiers come from Bradford and Lauenroth 2006
+* The values and equations for resource availability come from [Bradford and Lauenroth 2006](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#controls-over-invasion-of-bromus-tectorum-the-importance-of-climate-soil-disturbance-and-seed-availability)
+* The values and equations for wet-year growth modifiers come from [Bradford and Lauenroth 2006](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#controls-over-invasion-of-bromus-tectorum-the-importance-of-climate-soil-disturbance-and-seed-availability)
 * All three cheatgrass-wildfire parameters were derived from Fig. 2 of Whisenant et al. 1990 Changing fire frequencies on Idaho's Snake River Plains: ecological and management implications
