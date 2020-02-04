@@ -2,6 +2,8 @@
 
 [click here to skip to an example file with values derived from scientific publications](https://github.com/DrylandEcology/STEPWAT2/wiki/env.in#example-file)
 
+## Parameters
+
 STEPWAT2 expects this file to contain six lines of input with each line containing a varying number of parameters separated by _at least_ one space. The parameters, in the order that them must appear, are
 ```
 (average precipitation) (standard deviation of precipitation) (minimum precipitation) (maximum precipitation) (dry year) (wet year) (% precipitation during growing season) (transpiration window)
