@@ -53,3 +53,5 @@
 * [Disturbances](https://github.com/DrylandEcology/STEPWAT2/wiki/Disturbance-References)
 
 </details>
+
+[Publications](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications)
