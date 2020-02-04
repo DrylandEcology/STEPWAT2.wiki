@@ -4,7 +4,7 @@
 
 ## Parameters
 
-STEPWAT2 expects this file to contain six lines of input with each line containing a varying number of parameters separated by _at least_ one space. The parameters, in the order that them must appear, are
+STEPWAT2 expects this file to contain six lines of input with each line containing a varying number of parameters separated by _at least_ one space. Any line beginning with a `#` will be ignored, Maning you can add unlimited comments to the file. The parameters, in the order that them must appear, are
 ```
 (average precipitation) (standard deviation of precipitation) (minimum precipitation) (maximum precipitation) (dry year) (wet year) (% precipitation during growing season) (transpiration window)
 (average temperature) (standard deviation of temperature) (minimum temperature) (maximum temperature) (base growing temperature)
@@ -113,5 +113,16 @@ Warm season slope for linear term. See equations 12 and 13 in [Coffin and Lauenr
 ### warm season slope for quadratic term
 Warm season slope for quadratic term. See equations 12 and 13 in [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
 
-
 ## Example file
+```
+446  79.4     286       714     376      526     .40  30
+5.9  1.0     -22        22      4.4
+0    .002     .025      0.0975  0.025
+0    .00002   20        40
+0    .000006  0
+2    .1014   -.00257   -11      0.1014  -.00257
+```
+### References
+* Base growing temperature (4.4) described in Sims et al. 1978 Journal of Ecology
+* All values for fecal pats, ant mounds, and animal burrows come from [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
+* All values for temperature-based growth modifiers come from [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
