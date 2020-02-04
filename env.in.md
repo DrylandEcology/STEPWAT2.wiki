@@ -27,16 +27,16 @@ The minimum precipitation in millimeters for a single year.
 The maximum precipitation in millimeters for a single year.
 
 ### dry year
-A value in millimeters. Any year where total transpiration is less than or equal to this value will be treated as a dry year.
+A value in millimeters. Any year where total transpiration is less than or equal to this value will be treated as a dry year. See equation 3 in [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
 
 ### wet year
-A value in millimeters. Any year where total transpiration is greater than or equal to this value will be treated as a wet year. Wet years negatively affect succulents.
+A value in millimeters. Any year where total transpiration is greater than or equal to this value will be treated as a wet year. Wet years negatively affect succulents. See equation 4 in [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
 
 ### % precipitation during growing season
 The percent of precipitation that occurs during the growing season.
 
 ### transpiration window
-STEPWAT2 tracks the average precipitation over a number of years to determine if the current year's transpiration is notably lower than average. If it is, a small amount of additional transpiration is made available to plants. This value controls the size of the transpiration window, meaning the number of past years over which the average is calculated.
+STEPWAT2 tracks the average transpiration of plants over a number of years to determine if the current year's transpiration is notably lower than average. If it is, a small amount of additional transpiration is made available to plants. This value controls the size of the transpiration window, meaning the number of past years over which the average is calculated.
 
 ### average temperature
 The average temperature, in Celsius, of a single year.
@@ -65,10 +65,10 @@ The probability (between 0 and 1) that a fecal pat will occur in a single year.
 The probability that a pat will decompose or be removed in year 1.
 
 ### slope for recolonization equation
-Slope of the equation used to determine time until recolonization.
+Slope of the equation used to determine time until recolonization. See equation 17 in [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
 
 ### intercept for recolonization equation
-Intercept of the equation used to determine time until recolonization.
+Intercept of the equation used to determine time until recolonization. See equation 17 in [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
 
 ### use ant mounts
 Either 0 or 1.
@@ -96,22 +96,22 @@ Probability that an animal burrow will occur in a single year
 Minimum number of years before plants can reestablish following an animal burrow disturbance.
  
 ### cool season additive factor
-cool season additive factor
+Cool season additive factor. See equations 12 and 13 in [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
 
 ### cool season slope for linear term
-
+Cool season slope for linear term. See equations 12 and 13 in [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
 
 ### cool season slope for quadratic term
-
+Cool season slope for quadratic term. See equations 12 and 13 in [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
 
 ### warm season additive factor
-
+Warm season additive factor. See equations 12 and 13 in [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
 
 ### warm season slope for linear term
-
+Warm season slope for linear term. See equations 12 and 13 in [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
 
 ### warm season slope for quadratic term
-
+Warm season slope for quadratic term. See equations 12 and 13 in [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
 
 
 ## Example file
