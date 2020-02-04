@@ -108,3 +108,6 @@ cool season additive factor
 
 ### warm season slope for quadratic term
 
+
+
+## Example file
