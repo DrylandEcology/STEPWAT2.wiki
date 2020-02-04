@@ -1,21 +1,39 @@
-## Overview
+# Overview
+A disturbance is any physical event that disturbs the growth of the plant community. "Physical" because disturbances do not include [environmental events](https://github.com/DrylandEcology/STEPWAT2/wiki/Environment) like droughts which can also kill plants.
 
 There are three types of disturbances in STEPWAT2:
-1)
+1) [Fire](https://github.com/DrylandEcology/STEPWAT2/wiki/Disturbances#fire)
+2) [Grazing](https://github.com/DrylandEcology/STEPWAT2/wiki/Disturbances#grazing)
+3) [Animal disturbances](https://github.com/DrylandEcology/STEPWAT2/wiki/Disturbances#animal-disturbances)
 
-## Fire
+# Fire
+Fire causes a complete killing of all above-ground biomass for every species in the cell. Some species, most notably grasses, can be allowed to recover a proportion of their biomass following a fire by setting the [proportion recovery](https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in#proportion_recovered) input parameter to a values greater than 0.
 
-### Prescribed wildfire
+There are two mutually-exclusive fire regimes: prescribed and cheatgrass-driven
 
-### Cheatgrass-driven wildfire
+## Prescribed fire
+Prescribed fire is a way of simulating fires started by human for rangeland management purposes. The input parameters responsible for prescribed fire are located in the [resource group input file](https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in#prescribed_killfreq). Because it is defined in the rgroup file, it is possible to cause a fire for some [resource groups](https://github.com/DrylandEcology/STEPWAT2/wiki/Resource-Groups) but not others. It might seem unintuitive to allow a fire to affect some plants in a plot while leaving others alone, but this can reflect a real-world scenario if you are running a simulation including trees.
 
-## Grazing
+There are two mutually exclusive types of prescribed fire.
 
-## Animal disturbances
+### Stochastic prescribed fire
+Stochastic prescribed fire occurs randomly based on a percentage specified [in inputs](https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in#prescribed_killfreq).
 
-### Ant mounds
+### Periodic prescribed fire
+Periodic prescribed fire occurs on a schedule specified [in inputs](https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in#prescribed_killfreq).
 
-### Fecal pats
+## Cheatgrass-driven wildfire
+Cheatgrass-driven wildfire assumes that cheatgrass (brte) is the main determinant in the wildfire cycle. In order for this option to work correctly cheatgrass **must** be one of the species included in the [species input file](https://github.com/DrylandEcology/STEPWAT2/wiki/species.in).
 
-### Animal Burrows
+The algorithms and constants behind cheatgrass-driven wildfire come from Balch et al and Whisenant et al.
+
+# Grazing
+
+# Animal disturbances
+
+## Ant mounds
+
+## Fecal pats
+
+## Animal Burrows
 
