@@ -2,7 +2,7 @@
 
 [click here to skip to an example file with values derived from scientific publications](https://github.com/DrylandEcology/STEPWAT2/wiki/env.in#example-file)
 
-## Parameters
+# Parameters
 
 STEPWAT2 expects this file to contain six lines of input with each line containing a varying number of parameters separated by _at least_ one space. Any line beginning with a `#` will be ignored, Maning you can add unlimited comments to the file. The parameters, in the order that them must appear, are
 ```
@@ -13,6 +13,8 @@ STEPWAT2 expects this file to contain six lines of input with each line containi
 (use animal burrows) (probability of burrows) (min years before reestablishment) 
 (cool season additive factor) (cool season slope for linear term) (cool season slope for quadratic term) (warm season additive factor) (warm season slope for linear term) (warm season slope for quadratic term)
 ```
+
+# Precipitation parameters
 
 ### average precipitation
 The average precipitation in millimeters for a single year.
@@ -38,6 +40,8 @@ The percent of precipitation that occurs during the growing season.
 ### transpiration window
 STEPWAT2 tracks the average transpiration of plants over a number of years to determine if the current year's transpiration is notably lower than average. If it is, a small amount of additional transpiration is made available to plants. This value controls the size of the transpiration window, meaning the number of past years over which the average is calculated.
 
+# Temperature parameters
+
 ### average temperature
 The average temperature, in Celsius, of a single year.
 
@@ -52,6 +56,8 @@ The maximum temperature, in Celsius, of a single year.
 
 ### base growing temperature
 The lowest temperature, in Celsius, at which plants are allowed to grow.
+
+# Disturbance parameters
 
 ### Use fecal pats
 Either 0 or 1.
@@ -94,7 +100,9 @@ Probability that an animal burrow will occur in a single year
 
 ### min years before reestablishment
 Minimum number of years before plants can reestablish following an animal burrow disturbance.
- 
+
+# Temperature-based growth modifier parameters
+
 ### cool season additive factor
 Cool season additive factor. See equations 12 and 13 in [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
 
@@ -113,7 +121,9 @@ Warm season slope for linear term. See equations 12 and 13 in [Coffin and Lauenr
 ### warm season slope for quadratic term
 Warm season slope for quadratic term. See equations 12 and 13 in [Coffin and Lauenroth 1990](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#a-gap-dynamics-simulation-model-of-succession-in-a-semiarid-grassland).
 
-## Example file
+***
+
+# Example file
 ```
 446  79.4     286       714     376      526     .40  30
 5.9  1.0     -22        22      4.4
