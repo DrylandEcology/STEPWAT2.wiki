@@ -33,3 +33,78 @@ The percent of precipitation that occurs during the growing season.
 
 ### transpiration window
 STEPWAT2 tracks the average precipitation over a number of years to determine if the current year's transpiration is notably lower than average. If it is, a small amount of additional transpiration is made available to plants. This value controls the size of the transpiration window, meaning the number of past years over which the average is calculated.
+
+### average temperature
+The average temperature, in Celsius, of a single year.
+
+### standard deviation of temperature
+The standard deviation, in Celsius, of a single year.
+
+### minimum temperature
+The minimum temperature, in Celsius, of a single year.
+
+### maximum temperature
+The maximum temperature, in Celsius, of a single year.
+
+### base growing temperature
+The lowest temperature, in Celsius, at which plants are allowed to grow.
+
+### Use fecal pats
+Either 0 or 1.
+* 1 will turn on fecal pats.
+* 0 will turn off fecal pats.
+
+### probability of pats
+The probability (between 0 and 1) that a fecal pat will occur in a single year.
+
+### probability that a pat will decompose
+The probability that a pat will decompose or be removed in year 1.
+
+### slope for recolonization equation
+Slope of the equation used to determine time until recolonization.
+
+### intercept for recolonization equation
+Intercept of the equation used to determine time until recolonization.
+
+### use ant mounts
+Either 0 or 1.
+* 1 will turn on ant mounds.
+* 0 will turn off ant mounts.
+
+### probability of mounds
+Probability that an ant mound will occur in a single year.
+
+### minimum years before plants can reestablish
+Minimum years until plants can begin to reestablish.
+
+### maximum years before plants can reestablish
+Maximum years until plants can begin to reestablish.
+
+### use animal burrows
+Either 0 or 1.
+* 1 will turn on animal burrows.
+* 0 will turn off animal burrows.
+
+### probability of burrows
+Probability that an animal burrow will occur in a single year
+
+### min years before reestablishment
+Minimum number of years before plants can reestablish following an animal burrow disturbance.
+ 
+### cool season additive factor
+cool season additive factor
+
+### cool season slope for linear term
+
+
+### cool season slope for quadratic term
+
+
+### warm season additive factor
+
+
+### warm season slope for linear term
+
+
+### warm season slope for quadratic term
+
