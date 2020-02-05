@@ -12,7 +12,7 @@ Fire causes a complete killing of all above-ground biomass for every species in 
 There are two mutually-exclusive fire regimes: prescribed and cheatgrass-driven.
 
 ## Prescribed fire
-Prescribed fire is a way of simulating fires started by human for rangeland management purposes. The input parameters responsible for prescribed fire are located in the [resource group input file](https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in#prescribed_killfreq). Because it is defined in the rgroup file, it is possible to cause a fire for some [resource groups](https://github.com/DrylandEcology/STEPWAT2/wiki/Resource-Groups) but not others. It might seem unintuitive to allow a fire to affect some plants in a plot while leaving others alone, but this can reflect a real-world scenario if you are running a simulation including trees.
+Prescribed fire is a way of simulating fires started by humans for rangeland management purposes. The input parameters responsible for prescribed fire are located in the [resource group input file](https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in#prescribed_killfreq). Because it is defined in the rgroup file, it is possible to cause a fire for some [resource groups](https://github.com/DrylandEcology/STEPWAT2/wiki/Resource-Groups) but not others. It might seem unintuitive to allow a fire to affect some plants in a plot while leaving others alone, but this can reflect a real-world scenario if you are running a simulation including trees.
 
 There are two mutually exclusive types of prescribed fire.
 
