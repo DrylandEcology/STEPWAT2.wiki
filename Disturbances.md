@@ -7,7 +7,7 @@ There are three types of disturbances in STEPWAT2:
 3) [Animal disturbances](https://github.com/DrylandEcology/STEPWAT2/wiki/Disturbances#animal-disturbances)
 
 # Fire
-Fire causes a complete killing of all above-ground biomass for every species in the cell. Some species, most notably grasses, can be allowed to recover a proportion of their biomass following a fire by setting the [proportion recovery](https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in#proportion_recovered) input parameter to a values greater than 0.
+Fire causes a complete killing of all above-ground biomass for every species in the cell. Some species, most notably grasses, can be allowed to recover a proportion of their biomass following a fire by setting the [proportion recovery](https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in#proportion_recovered) input parameter to a value greater than 0.
 
 There are two mutually-exclusive fire regimes: prescribed and cheatgrass-driven.
 
