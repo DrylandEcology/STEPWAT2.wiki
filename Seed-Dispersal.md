@@ -23,11 +23,11 @@ A description of the output options for seed dispersal can be found [here](https
 ***
 
 ## Note on Seed Dispersal
-Seed dispersal is particularly sensitive to initial conditions. Remember that the only way for a species to establish in a given cell is by receiving seeds from a nearby cell, and every simulation begins from scratch with no species established. This means that without some intervention a species with seed dispersal turned on will never establish a first individual and therefore never establish at all.
+Seed dispersal is particularly sensitive to initial conditions. Remember that the only way for a species to establish in a given cell is by receiving seeds from a nearby cell, and every simulation begins with no species established. This means that without some intervention a species with seed dispersal turned on will never establish.
 
 There are two ways of overcoming this problem:
 1) Use [Spinup](https://github.com/DrylandEcology/STEPWAT2/wiki/Spinup) to allow the species to establish before seed dispersal is turned on. This is your best bet to ensure the species will have mature individuals ready to disperse seeds when the simulation begins.
-2) Use [colonization](https://github.com/DrylandEcology/STEPWAT2/wiki/Colonization) to establish the species any time during the simulation. Using colonization can turn the problem of establishing the first individuals to your advantage because it guarantees that no individuals will establish early. For example, if you would like to simulate a species colonizing an ecosystem in the middle of a simulation you can create a colonization event for that species to allow the first individual(s) to establish then let seed dispersal do the rest.
+2) Use [colonization](https://github.com/DrylandEcology/STEPWAT2/wiki/Colonization) to establish the species any time during the simulation. Using colonization can turn the problem of establishing the first individuals to your advantage because it guarantees that no individuals will establish early. For example, if you would like to simulate a species colonizing in the middle of a simulation you can create a colonization event for that species to allow the first individual(s) to establish then let seed dispersal do the rest.
 
 ***
 
