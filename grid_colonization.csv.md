@@ -43,7 +43,7 @@ The first year that the species will be allowed to colonize. This fields must be
 ## Duration
 How many years the species will be allowed to colonize. This fields must be populated with a single whole number.
 
-Just because a Species is allowed to colonize does not guarantee success. During establishment there are stochastic processes that could result in no individuals establishing for any given year.
+Just because a species is allowed to colonize does not guarantee it will establish. That is because there is a stochastic number draw (which is compared to the probability of establishment) in the establishment module that could result in no individuals establishing for any given year.
 
 _Duration_ gives the species more than one year to establish to combat the stochastic nature of establishment. The higher the value for _Duration_, the greater the chance that the species will establish.
 
