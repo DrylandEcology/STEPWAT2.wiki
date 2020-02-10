@@ -33,3 +33,9 @@ Determines if [group](https://github.com/DrylandEcology/STEPWAT2/wiki/Resource-G
 Determines if [species](https://github.com/DrylandEcology/STEPWAT2/wiki/Species)-level output should be generated.
 * `y` will generate species-level output.
 * `n` will not.
+
+# Example file
+```
+# Here is a comment. STEPWAT2 will ignore this.
+y  y  y  y  y  y
+```
