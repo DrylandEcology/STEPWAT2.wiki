@@ -142,16 +142,9 @@ The slope for mortality in wet years.
 ### gint
 The intercept for mortality in wet years
 
-## Cheatgrass-Wildfire Inputs
-The fourth and last table. These inputs allow for the implementation of wildfire based on cheatgrass biomass (g/m2). This option cannot be used if prescribed fire is on. The prescribed fire and wildfire options are mutually exclusive. The columns, as they appear from left to right, are:
-### ignition
-The cheatgrass biomass in g/m^2 required to ignite a fire.
-  * Input 0 to turn off cheatgrass-driven wildfire.
-
-### cheatgrass_coefficient
-The intercept of the cheatgrass biomass-fire probability equation.
-
-### wild_fire_slope
-The slope of the cheatgrass biomass-fire probability equation. 
-
-# [Click here to see an example file with references](https://github.com/DrylandEcology/STEPWAT2/wiki/Example-group.in-File)
+## Cheatgrass-Wildfire Flag
+This table is only one entry:
+* Input 1 to turn on cheatgrass-driven wildfires.
+  * In order for wildfires to occur cheatgrass (brte) **must** be one of the species in the [species input file](https://github.com/DrylandEcology/STEPWAT2/wiki/species.in)
+  * Turning on cheatgrass-driven wildfire overrides any fire regime [above](https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in#prescribed_killfreq)
+* Input 0 to turn off cheatgrass-driven wildfires.
