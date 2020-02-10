@@ -56,10 +56,10 @@ A year to kill all members of the group.
   * Input 0 to turn off killyr.
 
 ### killfreq_startyr
-The start year for killing due to fire.
+The start year for killing due to [prescribed fires](https://github.com/DrylandEcology/STEPWAT2/wiki/Disturbances#prescribed-fire).
 
 ### Prescribed_killfreq 
-The frequency of fires. 
+The frequency of [prescribed fires](https://github.com/DrylandEcology/STEPWAT2/wiki/Disturbances#prescribed-fire). 
   * Input 0 to turn off.
   * If Prescribed_killfreq is greater than 1 a fire will occur at a fixed interval.
   * If Prescribed_killfreq is less than 1 fire will occur randomly with Prescribed_killfreq representing the probability of fire.
