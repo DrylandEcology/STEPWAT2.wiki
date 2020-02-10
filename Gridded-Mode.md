@@ -4,6 +4,8 @@ The gridded mode of STEPWAT2 simulates an N x M grid of cells. Each cell is a st
 ## Setting up the Grid
 The [grid setup file](https://github.com/DrylandEcology/STEPWAT2/wiki/grid_setup.in) is where you can specify the number of cells for the simulation as well as turn on or off the various modules available to gridded mode.
 
+The size of each cell is specified in the [plot input file](https://github.com/DrylandEcology/STEPWAT2/wiki/plot.in) from single-plot mode.
+
 The gridded mode will also read in the input parameters from single-plot mode. Depending on your configuration of the grid setup file these single-plot input parameters will either be applied to all cells or be overwritten by cell-specific inputs.
 
 ## Cell-Specific Inputs
