@@ -35,7 +35,7 @@ A boolean value indicating if this group should be established annually or stoch
   * Set to 1 to force this group to establish every year. 
   * Set to 0 to establish this species randomly.
 
-### on A boolean to turn this group on or off.
+### A boolean to turn this group on or off.
   * Set to 1 to turn the group on.
   * Set to 0 to turn the group off.
 
