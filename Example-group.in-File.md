@@ -52,17 +52,16 @@ succulents	 -0.0025 6.736 -0.0217 6.736
 [end]
 
 #=============================================================
-#                 Cheatgrass-Wildfire Inputs
+#                 Cheatgrass-Wildfire flag
  
-# ignition cheatgrass_coefficient wild_fire_slope  
-  0        -0.117                 0.0093  
+0
 
 [end]
 ```
 
 ## Notes
 * This example file does not use any disturbances. 
-* `ignition` in the cheatgrass-wildfire table is turned OFF. If you would like to turn it on we recomend ignition = 12.05 (see references).
+* Cheatgrass-driven wildfire is turned off. If you decide to turn it on it will override any [prescribed fire](https://github.com/DrylandEcology/STEPWAT2/wiki/Disturbances#prescribed-fire) treatments you specified.
 
 ## References
 * density values from Biondini et al 1998 - used density% in Table 2 for p.cool.forb (Achillea millefolium) and p.warm.forb (Grindelia squarrosa)
@@ -74,4 +73,3 @@ succulents	 -0.0025 6.736 -0.0217 6.736
 * space parameter for shrubs was a guess by Kyle Palmquist.
 * The values and equations for resource availability come from [Bradford and Lauenroth 2006](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#controls-over-invasion-of-bromus-tectorum-the-importance-of-climate-soil-disturbance-and-seed-availability)
 * The values and equations for wet-year growth modifiers come from [Bradford and Lauenroth 2006](https://github.com/DrylandEcology/STEPWAT2/wiki/Publications#controls-over-invasion-of-bromus-tectorum-the-importance-of-climate-soil-disturbance-and-seed-availability)
-* All three cheatgrass-wildfire parameters were derived from Fig. 2 of Whisenant et al. 1990 Changing fire frequencies on Idaho's Snake River Plains: ecological and management implications
