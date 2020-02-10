@@ -146,5 +146,5 @@ The intercept for mortality in wet years
 This table is only one entry:
 * Input 1 to turn on cheatgrass-driven wildfires.
   * In order for wildfires to occur cheatgrass (brte) **must** be one of the species in the [species input file](https://github.com/DrylandEcology/STEPWAT2/wiki/species.in).
-  * Turning on cheatgrass-driven wildfire overrides any fire regime [above].(https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in#prescribed_killfreq)
+  * Turning on cheatgrass-driven wildfire overrides any fire regime [above](https://github.com/DrylandEcology/STEPWAT2/wiki/rgroup.in#prescribed_killfreq).
 * Input 0 to turn off cheatgrass-driven wildfires.
