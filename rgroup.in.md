@@ -88,10 +88,10 @@ The frequency of livestock grazing.
   * Input a value greater than 1 to indicate grazing on a fixed interval.
 
 ### proportion_grazing
-The proportion of total biomass removed due to grazing.
+The proportion of total biomass removed due to [grazing](https://github.com/DrylandEcology/STEPWAT2/wiki/Disturbances#grazing).
 
-### grazingfreq_startyr 
-The start year for grazing.
+### grazingfreq_startyr
+The start year for [grazing](https://github.com/DrylandEcology/STEPWAT2/wiki/Disturbances#grazing).
 
 ### biomass
 Along with transpiration, biomass constructs a simple linear relationship (grams per centimeter) used to calculate bvt.
