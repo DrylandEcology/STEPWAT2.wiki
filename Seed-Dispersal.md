@@ -1,5 +1,5 @@
 ## Overview
-Seed dispersal is an additional constraint on species establishment that only allows species to establish in a cell seeds are present. This module is a fantastic way to simulate recovery after [disturbance events](https://github.com/DrylandEcology/STEPWAT2/wiki/Disturbances) or, coupled with [colonization](https://github.com/DrylandEcology/STEPWAT2/wiki/Colonization), can be used to simulate a colonizing species entering the simulation.
+Seed dispersal is an additional constraint on [species establishment](https://github.com/DrylandEcology/STEPWAT2/wiki/Establishment) that only allows species to establish in a cell seeds are present. This module is a fantastic way to simulate recovery after [disturbance events](https://github.com/DrylandEcology/STEPWAT2/wiki/Disturbances) or, coupled with [colonization](https://github.com/DrylandEcology/STEPWAT2/wiki/Colonization), can be used to simulate a colonizing species entering the simulation.
 
 Seed dispersal is only available in [gridded mode](https://github.com/DrylandEcology/STEPWAT2/wiki/Gridded-Mode).
 
